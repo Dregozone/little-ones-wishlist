@@ -234,7 +234,7 @@ test('the manager stands alone rather than sitting in the sidebar shell', functi
     $content = $this->get(route('admin.items'))->assertOk()->getContent();
 
     expect($content)->toContain('id="admin-content"')
-        ->not->toContain('data-flux-sidebar')
+        ->not->toContain('<ui-sidebar')
         ->not->toContain('data-test="sidebar-menu-button"');
 });
 
